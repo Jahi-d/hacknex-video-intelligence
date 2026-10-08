@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/videos/
+data/frames/
+data/clips/
+data/crops/
+outputs/
+*.db
+.DS_Store
+.env
