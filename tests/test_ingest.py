@@ -65,7 +65,9 @@ def test_iter_frames_invalid_fps(tmp_path):
 
 
 def test_register_video(tmp_path, monkeypatch):
-    video = tmp_path / "test.mp4"
+    video = Path("data") / "videos" / "test_ingest.mp4"
+    video.parent.mkdir(parents=True, exist_ok=True)
+
     make_test_video(video)
 
     db_path = tmp_path / "test.db"
@@ -75,7 +77,7 @@ def test_register_video(tmp_path, monkeypatch):
 
     video_id = register_video(video, "CAM01", time_offset=10.0)
 
-    assert video_id == "CAM01_test"
+    assert video_id == "CAM01_test_ingest"
 
     row = database.get_video(video_id)
 
