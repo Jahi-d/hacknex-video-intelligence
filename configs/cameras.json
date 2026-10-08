@@ -1,0 +1,10 @@
+{
+  "cam01.mp4": {
+    "camera_id": "CAM01",
+    "time_offset": 0.0
+  },
+  "cam02.mp4": {
+    "camera_id": "CAM02",
+    "time_offset": 0.0
+  }
+}
